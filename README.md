@@ -307,8 +307,6 @@ kubectl -n grup4 rollout restart deployment/chesshub-socket
 
 ## Credencials de demo
 
-La demo en viu a **[http://grup4.infla.cat](http://grup4.infla.cat)** disposa d'un compte d'administrador pre-creat per a l'avaluació.
-
 | Rol | Correu | Contrasenya |
 |---|---|---|
 | Administrador | `uri@gmail.com` | `1qazZAQ!` |
